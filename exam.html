@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Online Exam</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    header {
+      background-color: #bcbcbc;
+      color: black;
+      padding: 15px;
+      font-size: 26px;
+      display: flex;
+      align-items: center;
+    }
+
+    .container {
+      display: flex;
+    }
+
+    nav.sidebar {
+      width: 200px;
+      background-color: #111;
+      color: white;
+      height: 95vh;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    nav.sidebar img {
+      width: 60px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+
+    nav.sidebar h3 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    nav.sidebar a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      margin: 10px 0;
+      font-size: 16px;
+    }
+
+    main {
+      flex: 1;
+      background-color: #31738f;
+      padding: 30px;
+      min-height: 85vh;
+      color: white;
+    }
+
+    main h3 {
+      margin-top: 0;
+      text-decoration: underline;
+    }
+
+    .section {
+      margin-top: 20px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 30px;
+      background-color: black;
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    Online Exam
+  </header>
+
+  <div class="container">
+    <nav class="sidebar">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135768.png" alt="User Icon" />
+      <h3>Student</h3>
+      <a href="dashboard-student.html">Dashboard</a>
+      <a href="my-marks.html">My Marks</a>
+    </nav>
+
+    <main>
+      <h3>Exam Details:</h3>
+      <div>
+        1. Course : BTCS<br />
+        2. Total Number Of Questions : 100<br />
+        3. Total Marks : 100
+      </div>
+
+      <div class="section">
+        <h3>Rules:</h3>
+        <ol>
+          <li>All questions are MCQ (multiple choice questions).</li>
+          <li>Only one choice is correct among the given options.</li>
+          <li>Each question carries different marks.</li>
+          <li>Try to answer as quickly as possible.</li>
+          <li>If you refresh or go back, the current question is counted as attempted, and a new one will be shown.</li>
+          <li>Questions are presented randomly.</li>
+          <li>You will be able to view your marks immediately after submission.</li>
+        </ol>
+      </div>
+
+      <a href="exam.html" class="btn">Enter Examination</a>
+    </main>
+  </div>
+
+</body>
+</html>

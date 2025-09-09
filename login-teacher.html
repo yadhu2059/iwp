@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Examination - Teacher Login</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #e6edf3;
+    }
+
+    .header {
+      background-color: #000000;
+      color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 30px;
+    }
+
+    .nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-size: 16px;
+    }
+
+    .login-box {
+      background: white;
+      width: 400px;
+      margin: 100px auto;
+      padding: 40px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .login-box h2 {
+      color: #206ba4;
+      font-size: 32px;
+      margin-bottom: 30px;
+    }
+
+    .login-box input[type="text"],
+    .login-box input[type="password"] {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      font-size: 16px;
+      border: 2px solid #000;
+    }
+
+    .login-box input[type="text"] {
+      border-color: #b3d7ff;
+    }
+
+    .login-box button {
+      background-color: #206ba4;
+      color: white;
+      border: none;
+      padding: 10px 30px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .login-box button:hover {
+      background-color: #154d78;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>Online Examination</h1>
+    <div class="nav">
+      <a href="index3.html">Home</a>
+    </div>
+  </div>
+
+  <div class="login-box">
+    <h2>Teacher Login Panel</h2>
+    <form>
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <br><br>
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+</body>
+</html>

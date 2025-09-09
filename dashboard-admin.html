@@ -1,0 +1,161 @@
+<!--<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Welcome, Admin</h2>
+  <button onclick="alert('Teacher Section feature coming soon!')">Teacher Section</button><br>
+  <button onclick="alert('Student Section feature coming soon!')">Student Section</button><br>
+  <button onclick="alert('Manage Course feature coming soon!')">Manage Course</button><br>
+  <button onclick="location.href='index3.html'">Logout</button>
+</body>
+</html>
+-->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Exam - Admin</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+    }
+
+    header {
+      background-color: white;
+      padding: 15px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #ccc;
+    }
+
+    header h1 {
+      font-size: 24px;
+    }
+
+    .menu-icon {
+      font-size: 24px;
+      margin-left: 10px;
+    }
+
+    .logout-btn {
+      background-color: red;
+      color: white;
+      padding: 8px 20px;
+      border: none;
+      border-radius: 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .container {
+      display: flex;
+      flex: 1;
+    }
+
+    .sidebar {
+      width: 250px;
+      background-color: #2573b4;
+      color: white;
+      padding: 30px 20px;
+    }
+
+    .sidebar .admin-icon {
+      font-size: 80px;
+      margin-bottom: 15px;
+      text-align: center;
+    }
+
+    .sidebar h2 {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      font-size: 18px;
+      margin: 15px 0;
+    }
+
+    .sidebar a i {
+      margin-right: 10px;
+    }
+
+    .main {
+      flex: 1;
+      padding: 40px;
+    }
+
+    .card-container {
+      display: flex;
+      gap: 30px;
+    }
+
+    .card {
+      background-color: #0f5468;
+      color: white;
+      padding: 40px 60px;
+      border-radius: 15px;
+      text-align: center;
+      flex: 1;
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    .card:nth-child(2) {
+      background-color: #2c3e3f;
+    }
+
+    footer {
+      text-align: right;
+      padding: 10px 20px;
+      font-size: 14px;
+      color: #333;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Online Exam <i class="fas fa-bars menu-icon"></i></h1>
+    <a href="index3.html"><button class="logout-btn">Logout</button></a>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <div class="admin-icon">
+        <i class="fas fa-user-shield"></i>
+      </div>
+      <h2>Admin</h2>
+      <a href="#"><i class="fas fa-chalkboard-teacher"></i> Teacher Section</a>
+      <a href="#"><i class="fas fa-user-graduate"></i> Student section</a>
+      <a href="#"><i class="fas fa-book"></i> Manage Course</a>
+    </aside>
+
+    <main class="main">
+      <div class="card-container">
+        <div class="card">Total Registered Students</div>
+        <div class="card">Student Marks</div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

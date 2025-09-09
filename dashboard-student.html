@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Online Exam</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background-color: #1f2b2f;
+      color: white;
+    }
+
+    .topbar {
+      background-color: #616c76;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    .topbar h1 {
+      font-size: 24px;
+      color: black;
+    }
+
+    .nav-buttons {
+      display: flex;
+      gap: 10px;
+    }
+
+    .nav-buttons button {
+      padding: 6px 15px;
+      border: none;
+      border-radius: 15px;
+      font-size: 15px;
+      cursor: pointer;
+      background-color: #495057;
+      color: white;
+    }
+
+    .nav-buttons button.logout {
+      background-color: red;
+    }
+
+    .container {
+      display: flex;
+      height: calc(100vh - 50px);
+    }
+
+    .sidebar {
+      width: 250px;
+      background-color: #000;
+      padding: 20px;
+    }
+
+    .sidebar .profile {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+
+    .profile img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 10px;
+    }
+
+    .profile h3 {
+      margin: 0;
+      font-size: 22px;
+    }
+
+    .sidebar ul {
+      list-style: none;
+    }
+
+    .sidebar ul li {
+      padding: 12px 0;
+      font-size: 18px;
+      color: white;
+      cursor: pointer;
+    }
+
+    .main-content {
+      flex: 1;
+      padding: 40px;
+      display: flex;
+      gap: 30px;
+      align-items: flex-start;
+    }
+
+    .card {
+      background-color: #344044;
+      padding: 25px 40px;
+      border-radius: 15px;
+      font-size: 26px;
+      color: white;
+      cursor: pointer;
+    }
+
+    .card.active {
+      background-color: #003366;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <h1>Online Exam ☰</h1>
+    <div class="nav-buttons">
+        <a href="index3.html"><button class="logout">Logout</button></a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="sidebar">
+      <div class="profile">
+        <img src="https://img.icons8.com/ios-filled/100/graduation-cap.png" alt="Profile Icon" />
+        <h3>Student</h3>
+      </div>
+      <ul>
+         <a href="exam.html"><li>Examination</li></a>
+        <a href="my-marks.html"><li>My Marks</li></a>
+      </ul>
+    </div>
+
+    <div class="main-content">
+      <div class="card active">Available Exams</div>
+      <div class="card">Total Questions</div>
+    </div>
+  </div>
+
+</body>
+</html>
